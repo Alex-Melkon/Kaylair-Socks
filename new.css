@@ -33,8 +33,6 @@ h3 { font-size: 1rem; font-weight: 600; }
 .crop { position: absolute; max-width: none; height: auto; width: calc(var(--z) * 100%); left: calc(50% - var(--x) * var(--z) * 100%); top: calc(50% - var(--y) * var(--z) * var(--r) * 100%); }
 
 /* Header */
-.announce { display: block; padding: .55rem 1rem; background: var(--ink); color: #fff; text-align: center; font-size: .875rem; }
-.announce span { text-decoration: underline; text-underline-offset: 3px; }
 .nav { position: sticky; top: 0; z-index: 50; height: 76px; margin-bottom: -76px; padding-inline: var(--gutter); display: flex; align-items: center; gap: 2.5rem; transition: background .25s; }
 .nav.scrolled { background: #fff; box-shadow: 0 1px 0 var(--line); }
 .logo { font-weight: 700; font-size: 1.75rem; letter-spacing: -.02em; line-height: 1; white-space: nowrap; }
