@@ -17,6 +17,6 @@ For a full store later, the same design can be ported to a Shopify theme.
 Any static host works (Netlify, Vercel, GitHub Pages, Cloudflare Pages): upload the folder as-is.
 
 ## Publishing changes
-The live preview is served by GitHub Pages from the `main` branch: commit and push, and it updates in a minute or so.
+The live site (https://kaylair.com) is served by GitHub Pages from the `main` branch: commit and push, and it updates in a minute or so.
 When a CSS or JS file changes, raise the `?v=1` number on its link in `index.html`,
 otherwise browsers can keep showing the old version for up to 10 minutes.
