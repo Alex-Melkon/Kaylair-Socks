@@ -129,8 +129,8 @@ h3 { font-size: 1rem; font-weight: 600; }
 .contact p { font-size: 1.15rem; max-width: 32rem; margin-inline: auto; }
 .contact-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 2rem; }
 
-/* Footer: bottom padding leaves room for the preview switch */
-.footer { display: grid; grid-template-columns: 1fr auto auto; gap: 2.5rem clamp(2.5rem, 9vw, 9rem); padding: 4rem var(--gutter) 6.5rem; background: var(--ink); color: #fff; }
+/* Footer */
+.footer { display: grid; grid-template-columns: 1fr auto auto; gap: 2.5rem clamp(2.5rem, 9vw, 9rem); padding: 4rem var(--gutter) 2.5rem; background: var(--ink); color: #fff; }
 .footer .logo i { color: inherit; }
 .footer p { margin-top: .75rem; }
 .footer nav { display: grid; gap: .6rem; align-content: start; overflow-wrap: anywhere; }
